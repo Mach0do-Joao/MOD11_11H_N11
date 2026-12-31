@@ -1,0 +1,11 @@
+C:\Users\ESEN\Desktop\Visual Studio Community\GestEmpresa\GestEmpresa\bin\Debug\GestEmpresa.exe.config
+C:\Users\ESEN\Desktop\Visual Studio Community\GestEmpresa\GestEmpresa\bin\Debug\GestEmpresa.exe
+C:\Users\ESEN\Desktop\Visual Studio Community\GestEmpresa\GestEmpresa\bin\Debug\GestEmpresa.pdb
+C:\Users\ESEN\Desktop\Visual Studio Community\GestEmpresa\GestEmpresa\obj\Debug\GestEmpresa.csproj.AssemblyReference.cache
+C:\Users\ESEN\Desktop\Visual Studio Community\GestEmpresa\GestEmpresa\obj\Debug\GestEmpresa.frm_JanelaPrincipal.resources
+C:\Users\ESEN\Desktop\Visual Studio Community\GestEmpresa\GestEmpresa\obj\Debug\GestEmpresa.Properties.Resources.resources
+C:\Users\ESEN\Desktop\Visual Studio Community\GestEmpresa\GestEmpresa\obj\Debug\GestEmpresa.csproj.GenerateResource.cache
+C:\Users\ESEN\Desktop\Visual Studio Community\GestEmpresa\GestEmpresa\obj\Debug\GestEmpresa.csproj.CoreCompileInputs.cache
+C:\Users\ESEN\Desktop\Visual Studio Community\GestEmpresa\GestEmpresa\obj\Debug\GestEmpresa.exe
+C:\Users\ESEN\Desktop\Visual Studio Community\GestEmpresa\GestEmpresa\obj\Debug\GestEmpresa.pdb
+C:\Users\ESEN\Desktop\Visual Studio Community\GestEmpresa\GestEmpresa\obj\Debug\GestEmpresa.frm_VerEditarEmprego.resources
